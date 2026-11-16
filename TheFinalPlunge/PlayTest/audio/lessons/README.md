@@ -32,9 +32,9 @@ When a lesson step is reached, Commander Vorak's comms HUD pops up on the middle
 - **Step Name:** Step 6: Rollout & Launch to Pad
 - **Voice Script:** "Excellent rocket craftsmanship! The launchpad crew is waiting. Roll out to the pad and prepare for ignition."
 
-### File: `lesson-1-passed.mp3`
+### File: `lesson-1-passed.mp3` [INSTALLED ✓]
 - **Trigger:** Played when passing Lesson 1 (VAB Assembly & Pad Rollout)
-- **Voice Script:** "Rocket assembly verified, Cadet! Your vessel has cleared structural inspection and is fueled on the pad. Time to take your seat in the cockpit for flight training."
+- **Voice Script:** "Let's see how you do in the driver's seat."
 
 
 ## Lesson 2: Launch & Orbit Insertion
@@ -94,7 +94,20 @@ When a lesson step is reached, Commander Vorak's comms HUD pops up on the middle
 
 
 
-## Lesson 3: Lunar Transfer & Vulpis SOI Intercept
+## Lesson 3: Orbital Mechanics & Sphere of Influence (SOI)
+
+This is an interactive observational simulation. Cadets create maneuver nodes, adjust Prograde/Retrograde and the Time slider to shape their orbit, and click **[Confirm Trajectory]** to commit the burn instantly without manual steering.
+
+- **Step 1:** Open Map View & Place Maneuver Node (`soi-step-create-node`)
+- **Step 2:** Pull Prograde (+180 m/s) & Confirm Trajectory (`soi-step-prograde`)
+- **Step 3:** Target Orbit Intercept: In/Out & PRO/RET Sliders (`soi-step-timing`)
+- **Step 4:** Escape Velocity & Ignis SOI Exit (`soi-step-escape-soi`)
+- **Step 5:** Target Vulpis SOI & Patched Conics Intercept (`soi-step-vulpis-soi`)
+- **Step 6:** Retrograde Capture into Stable Lunar Orbit (`soi-step-capture`)
+
+
+
+## Lesson 4: Lunar Transfer & Vulpis SOI Intercept
 
 ### File: `trans-step-create-node-1.mp3` [INSTALLED ✓]
 - **Step Name:** Step 1: Open Map & Plot Ignis Departure Node
@@ -206,7 +219,7 @@ Each lesson has its own unique certification debrief voice line delivered by Com
 
 | Lesson | Filename | Status | Spoken Voice Script |
 |---|---|---|---|
-| **Lesson 1** (VAB Basics) | `lesson-1-passed.mp3` | Pending | *"Rocket assembly verified, Cadet! Your vessel has cleared structural inspection and is fueled on the pad. Time to take your seat in the cockpit for flight training."* |
+| **Lesson 1** (VAB Basics) | `lesson-1-passed.mp3` | **INSTALLED ✓** | *"Let's see how you do in the driver's seat."* |
 | **Lesson 2** (Orbit Insertion) | `lesson-2-passed.mp3` | **INSTALLED ✓** | *"Good job Cadet. There is still much to learn, but not crashing on your first flight shows real promise. Let's move on to navigating to other planetary bodies."* |
 | **Lesson 3** (Lunar Transfer) | `lesson-3-passed.mp3` | **INSTALLED ✓** | *"Cadet, you have successfully made it to Vulpis. Now let's see if you can touch down without breaking anything."* |
 | **Lesson 4** (Vulpis Landing) | `lesson-4-passed.mp3` | Pending | *"Touchdown confirmed! Not a scratch on the struts, Cadet. Controlled powered descent on an airless moon is no easy feat. Wear that landing badge with pride."* |
